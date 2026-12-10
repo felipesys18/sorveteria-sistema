@@ -1,0 +1,562 @@
+.pagina-app {
+    --app-ink: #172b4d;
+    --app-muted: #63748b;
+    --app-border: #e4eaf1;
+    --app-primary: #176b87;
+    --app-primary-dark: #12566d;
+    --app-surface: #ffffff;
+    --app-shadow: 0 8px 24px rgba(28, 48, 74, 0.06);
+    background: #f4f7fb;
+    color: var(--app-ink);
+}
+
+.pagina-app .navbar {
+    background: var(--app-surface);
+    border-bottom: 1px solid var(--app-border);
+    box-shadow: 0 2px 10px rgba(28, 48, 74, 0.04);
+}
+
+.pagina-app .navbar-content {
+    max-width: 1480px;
+}
+
+.pagina-app .logo {
+    display: flex;
+    align-items: center;
+    gap: 11px;
+    color: var(--app-ink);
+    white-space: nowrap;
+}
+
+.pagina-app .logo strong {
+    color: var(--app-primary);
+}
+
+.pagina-app .logo-marca {
+    display: grid;
+    width: 38px;
+    height: 38px;
+    place-items: center;
+    border-radius: 11px;
+    background: #e7f2f6;
+    color: var(--app-primary);
+    font-size: 13px;
+    font-weight: 800;
+    letter-spacing: 0.02em;
+}
+
+.pagina-app .nav-right {
+    gap: 24px;
+}
+
+.pagina-app .nav-links {
+    gap: 4px;
+}
+
+.pagina-app .nav-link {
+    padding: 9px 12px;
+    border-radius: 8px;
+    color: #53647b;
+    font-size: 13px;
+    font-weight: 600;
+}
+
+.pagina-app .nav-link:hover {
+    background: #f1f5f8;
+    color: var(--app-ink);
+}
+
+.pagina-app .nav-link.ativo {
+    background: #e7f2f6;
+    color: var(--app-primary-dark);
+}
+
+.pagina-app .nav-link-sair {
+    color: #9b4545;
+}
+
+.pagina-app .nav-user {
+    padding-left: 18px;
+    border-left: 1px solid var(--app-border);
+    color: var(--app-ink);
+    font-size: 13px;
+}
+
+.pagina-app .nav-user-cargo {
+    color: var(--app-muted);
+}
+
+.pagina-app .conteudo {
+    max-width: 1480px;
+    padding: 36px 32px 56px;
+}
+
+.pagina-app .header-secao {
+    margin-bottom: 26px;
+}
+
+.pagina-app .sobrelinha {
+    margin-bottom: 9px;
+    color: var(--app-primary);
+    font-size: 10px;
+    font-weight: 800;
+    letter-spacing: 0.12em;
+}
+
+.pagina-app .sobrelinha span {
+    padding: 0 5px;
+    color: #a4b1bf;
+}
+
+.pagina-app .header-secao h1 {
+    margin-bottom: 7px;
+    color: var(--app-ink);
+    font-size: clamp(26px, 3vw, 32px);
+    letter-spacing: -0.035em;
+}
+
+.pagina-app .header-secao > div > p:last-child {
+    color: var(--app-muted);
+    font-size: 13px;
+    line-height: 1.55;
+}
+
+.pagina-app .grid-vendas {
+    grid-template-columns: minmax(0, 0.95fr) minmax(0, 1.05fr);
+    align-items: start;
+    gap: 18px;
+}
+
+.pagina-app .totais-rapidos {
+    gap: 12px;
+}
+
+.pagina-app .card-mini,
+.pagina-app .card-formulario,
+.pagina-app .card-historico {
+    border: 1px solid var(--app-border);
+    border-radius: 12px;
+    background: var(--app-surface);
+    box-shadow: var(--app-shadow);
+}
+
+.pagina-app .card-mini {
+    min-width: 145px;
+    padding: 17px 20px;
+    gap: 7px;
+}
+
+.pagina-app .label-mini {
+    color: var(--app-muted);
+    font-size: 10px;
+    letter-spacing: 0.06em;
+}
+
+.pagina-app .numero-mini {
+    color: var(--app-ink);
+    font-size: 21px;
+}
+
+.pagina-app .card-formulario,
+.pagina-app .card-historico {
+    min-width: 0;
+    padding: 24px;
+}
+
+.pagina-app .secao-form {
+    gap: 17px;
+}
+
+.pagina-app .secao-form h3 {
+    margin: 0 0 3px;
+    padding-bottom: 12px;
+    border-bottom: 1px solid var(--app-border);
+    color: var(--app-ink);
+    font-size: 16px;
+}
+
+.pagina-app .secao-form h3.titulo-produtos {
+    margin-top: 8px !important;
+}
+
+.pagina-app .campo-input {
+    gap: 7px;
+}
+
+.pagina-app .campo-input label {
+    color: #52647a;
+    font-size: 12px;
+    letter-spacing: 0;
+    text-transform: none;
+}
+
+.pagina-app .campo-input input,
+.pagina-app .campo-input select,
+.pagina-app .campo-input textarea,
+.pagina-app .input-busca {
+    min-height: 42px;
+    padding: 10px 12px;
+    border: 1px solid #dce4ec;
+    border-radius: 8px;
+    background-color: #fff;
+    color: var(--app-ink);
+    font-size: 13px;
+}
+
+.pagina-app .campo-input textarea {
+    min-height: 92px;
+}
+
+.pagina-app .campo-input input:focus,
+.pagina-app .campo-input select:focus,
+.pagina-app .campo-input textarea:focus,
+.pagina-app .input-busca:focus {
+    border-color: #4a9ab2;
+    outline: none;
+    box-shadow: 0 0 0 3px rgba(23, 107, 135, 0.12);
+}
+
+.pagina-app .campo-input input:disabled,
+.pagina-app .campo-input input[readonly] {
+    background: #f5f7f9;
+    color: #66778a;
+}
+
+.pagina-app .campo-checkbox label {
+    display: flex;
+    align-items: center;
+    gap: 9px;
+}
+
+.pagina-app .campo-checkbox input[type="checkbox"] {
+    width: 16px;
+    height: 16px;
+    min-height: 0;
+    padding: 0;
+    accent-color: var(--app-primary);
+}
+
+.pagina-app .campo-checkbox input[type="checkbox"]:focus {
+    box-shadow: none;
+}
+
+.pagina-app .item-produto {
+    grid-template-columns: minmax(120px, 2fr) repeat(3, minmax(80px, 1fr)) 38px;
+    gap: 10px;
+    padding: 14px;
+    border: 1px solid var(--app-border);
+    border-radius: 10px;
+    background: #f8fafc;
+}
+
+.pagina-app .btn-remover {
+    width: 38px;
+    height: 38px;
+    border-radius: 8px;
+    background: #fff1f0;
+    color: #a94442;
+}
+
+.pagina-app .btn-remover:hover {
+    background: #ffe2df;
+    transform: none;
+}
+
+.pagina-app .btn-adicionar-produto {
+    padding: 10px 14px;
+    border: 1px solid #cfe0e7;
+    border-radius: 8px;
+    background: #eff6f8;
+    color: var(--app-primary-dark);
+    font-size: 12px;
+}
+
+.pagina-app .btn-adicionar-produto:hover {
+    background: #e2eff3;
+    box-shadow: none;
+    transform: none;
+}
+
+.pagina-app .secao-totais {
+    padding: 16px;
+    border: 1px solid var(--app-border);
+    border-radius: 10px;
+    background: #f8fafc;
+}
+
+.pagina-app .campo-total label {
+    color: var(--app-muted);
+    font-size: 10px;
+    letter-spacing: 0.04em;
+}
+
+.pagina-app .campo-total span {
+    color: var(--app-ink);
+    font-size: 17px;
+}
+
+.pagina-app .campo-total.destaque {
+    background: var(--app-primary);
+}
+
+.pagina-app .botoes-form {
+    justify-content: flex-end;
+    gap: 9px;
+    margin-top: 22px;
+    padding-top: 20px;
+    border-top: 1px solid var(--app-border);
+}
+
+.pagina-app .btn-primario,
+.pagina-app .btn-secundario {
+    min-width: auto;
+    padding: 11px 17px;
+    border: 1px solid transparent;
+    border-radius: 8px;
+    font-size: 12px;
+    letter-spacing: 0.025em;
+    text-transform: none;
+    transition: background-color 0.18s ease, border-color 0.18s ease, color 0.18s ease;
+}
+
+.pagina-app .btn-primario {
+    background: var(--app-primary);
+    box-shadow: none;
+}
+
+.pagina-app .btn-primario:hover {
+    background: var(--app-primary-dark);
+    box-shadow: none;
+    transform: none;
+}
+
+.pagina-app .btn-secundario {
+    border-color: var(--app-border);
+    background: #fff;
+    color: #52647a;
+}
+
+.pagina-app .btn-secundario:hover {
+    border-color: #bdcbd8;
+    background: #f7f9fb;
+    color: var(--app-ink);
+}
+
+.pagina-app .header-card {
+    margin-bottom: 18px;
+}
+
+.pagina-app .header-card h3 {
+    color: var(--app-ink);
+    font-size: 16px;
+}
+
+.pagina-app .input-busca {
+    min-width: 180px;
+}
+
+.pagina-app .tabela-container {
+    border: 1px solid var(--app-border);
+    border-radius: 9px;
+}
+
+.pagina-app .tabela-vendas {
+    min-width: 590px;
+}
+
+.pagina-app .tabela-vendas thead {
+    background: #f5f8fb;
+    border-bottom: 1px solid var(--app-border);
+}
+
+.pagina-app .tabela-vendas th {
+    padding: 12px 13px;
+    color: #596c82;
+    font-size: 10px;
+    letter-spacing: 0.045em;
+    white-space: nowrap;
+}
+
+.pagina-app .tabela-vendas td {
+    padding: 12px 13px;
+    border-bottom: 1px solid #edf1f5;
+    color: #3d5067;
+    font-size: 12px;
+}
+
+.pagina-app .tabela-vendas tbody tr:hover {
+    background: #f8fafc;
+}
+
+.pagina-app .tabela-vendas .vazio td {
+    padding: 34px 12px;
+    color: var(--app-muted);
+}
+
+.pagina-app .btn-editar,
+.pagina-app .btn-visualizar {
+    border-radius: 7px;
+    background: #e7f2f6;
+    color: var(--app-primary-dark);
+}
+
+.pagina-app .btn-editar:hover,
+.pagina-app .btn-visualizar:hover {
+    background: #d7eaf0;
+}
+
+.pagina-app :focus-visible {
+    outline: 3px solid rgba(23, 107, 135, 0.35);
+    outline-offset: 2px;
+}
+
+@media (max-width: 1100px) {
+    .pagina-app .grid-vendas {
+        grid-template-columns: 1fr;
+    }
+
+    .pagina-app .card-historico {
+        width: 100%;
+    }
+}
+
+@media (max-width: 900px) {
+    .pagina-app .navbar-content {
+        height: auto;
+        min-height: 70px;
+        padding: 12px 22px;
+        flex-wrap: wrap;
+        gap: 12px;
+    }
+
+    .pagina-app .nav-right {
+        width: 100%;
+        justify-content: space-between;
+        gap: 12px;
+    }
+
+    .pagina-app .nav-links {
+        flex-wrap: wrap;
+    }
+}
+
+@media (max-width: 768px) {
+    .pagina-app .conteudo {
+        padding: 26px 18px 40px;
+    }
+
+    .pagina-app .header-secao {
+        gap: 18px;
+    }
+
+    .pagina-app .totais-rapidos {
+        flex-wrap: wrap;
+    }
+
+    .pagina-app .card-mini {
+        flex: 1 1 130px;
+    }
+
+    .pagina-app .grupo-campos,
+    .pagina-app .secao-totais {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    .pagina-app .item-produto {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        align-items: end;
+    }
+
+    .pagina-app .item-produto .btn-remover {
+        grid-column: 2;
+        justify-self: end;
+    }
+
+    .pagina-app .card-formulario,
+    .pagina-app .card-historico {
+        padding: 19px;
+    }
+
+    .pagina-app .header-card {
+        align-items: flex-start;
+    }
+
+    .pagina-app .header-card .input-busca {
+        min-width: 0;
+        width: 100%;
+    }
+}
+
+@media (max-width: 480px) {
+    .pagina-app .navbar-content {
+        padding: 12px 16px;
+    }
+
+    .pagina-app .nav-right {
+        align-items: flex-start;
+        flex-direction: column-reverse;
+    }
+
+    .pagina-app .nav-user {
+        padding-left: 0;
+        border-left: 0;
+        align-items: flex-start;
+    }
+
+    .pagina-app .nav-links {
+        gap: 3px;
+    }
+
+    .pagina-app .nav-link {
+        padding: 8px 9px;
+        font-size: 12px;
+    }
+
+    .pagina-app .conteudo {
+        padding: 22px 14px 34px;
+    }
+
+    .pagina-app .totais-rapidos {
+        width: 100%;
+    }
+
+    .pagina-app .grupo-campos,
+    .pagina-app .secao-totais {
+        grid-template-columns: 1fr;
+    }
+
+    .pagina-app .item-produto {
+        grid-template-columns: 1fr;
+    }
+
+    .pagina-app .item-produto .btn-remover {
+        grid-column: 1;
+    }
+
+    .pagina-app .botoes-form {
+        flex-wrap: wrap;
+    }
+
+    .pagina-app .botoes-form > button {
+        flex: 1;
+    }
+}
+
+@media print {
+    .pagina-app {
+        background: #fff;
+    }
+
+    .pagina-app .navbar,
+    .pagina-app .botoes-form,
+    .pagina-app .btn-remover,
+    .pagina-app .btn-adicionar-produto {
+        display: none;
+    }
+
+    .pagina-app .card-mini,
+    .pagina-app .card-formulario,
+    .pagina-app .card-historico {
+        box-shadow: none;
+    }
+}

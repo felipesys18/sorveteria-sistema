@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="pt">
+    <head>
+        <meta charset="UTF-8"/>
+        <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+        <link rel="stylesheet" href="style-login.css">
+        <link rel="stylesheet" href="style-auth.css">
+        <title>Acesso | Sorveteria Pro</title>
+    </head>
+    <body class="pagina-autenticacao">
+        <form id="loginForm" class="auth-card">
+            <div class="auth-brand" aria-label="Sorveteria Pro">
+                <span class="auth-brand-mark" aria-hidden="true">SP</span>
+                <span>Sorveteria <strong>Pro</strong></span>
+            </div>
+            <div class="titulo-login">
+                <h1>Acesse sua conta</h1>
+                <div class="barra-horizontal"></div>
+            </div>
+            <p class="auth-description">Entre para acessar o painel de gestão da sorveteria.</p>
+
+            <div class="campo-input">
+                <label for="email">E-mail*</label>
+                <input type="email" id="email" placeholder="voce@empresa.com" autocomplete="email" required>
+            </div>
+
+            <div class="campo-input">
+                <label for="senha">Senha*</label>
+                <input type="password" id="senha" placeholder="Sua senha" autocomplete="current-password" required>
+            </div>
+
+            <label class="lembrar-me" for="lembrar">
+                <input type="checkbox" id="lembrar">
+                <span>Lembrar-me</span>
+            </label>
+
+            <button type="submit" class="auth-submit">Entrar</button>
+
+            <p class="cadastrar">Ainda não tem cadastro?<a href="cadastro.html">Criar conta</a></p>
+        </form>
+
+        <script src="login.js"></script>
+
+    </body>
+</html>

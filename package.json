@@ -1,0 +1,11 @@
+{
+  "name": "sorveteria-site-oficial",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Sistema web de gerenciamento de sorveteria",
+  "scripts": {
+    "start": "npm --prefix Back-end start",
+    "dev": "npm --prefix Back-end run dev",
+    "install:backend": "npm --prefix Back-end install"
+  }
+}

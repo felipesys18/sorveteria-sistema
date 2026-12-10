@@ -1,0 +1,187 @@
+body.pagina-autenticacao {
+    --auth-ink: #172b4d;
+    --auth-muted: #63748b;
+    --auth-border: #e0e7ef;
+    --auth-primary: #176b87;
+    --auth-primary-dark: #12566d;
+    min-height: 100vh;
+    height: auto;
+    padding: 28px 18px;
+    background-color: #17364b;
+    background-image:
+        linear-gradient(135deg, rgba(15, 42, 62, 0.78), rgba(20, 75, 96, 0.56)),
+        url("imagem-fundo.png");
+    background-position: center;
+    background-size: cover;
+    color: var(--auth-ink);
+}
+
+.pagina-autenticacao .auth-card {
+    display: flex;
+    flex-direction: column;
+    width: min(100%, 440px);
+    gap: 22px;
+    padding: 36px;
+    border: 1px solid rgba(255, 255, 255, 0.72);
+    border-radius: 18px;
+    background: rgba(255, 255, 255, 0.97);
+    box-shadow: 0 24px 70px rgba(8, 29, 45, 0.28);
+}
+
+.pagina-autenticacao .auth-brand {
+    display: flex;
+    align-items: center;
+    gap: 11px;
+    color: var(--auth-ink);
+    font-size: 17px;
+    font-weight: 700;
+}
+
+.pagina-autenticacao .auth-brand strong {
+    color: var(--auth-primary);
+}
+
+.pagina-autenticacao .auth-brand-mark {
+    display: grid;
+    width: 40px;
+    height: 40px;
+    place-items: center;
+    border-radius: 11px;
+    background: #e7f2f6;
+    color: var(--auth-primary);
+    font-size: 13px;
+    font-weight: 800;
+}
+
+.pagina-autenticacao .titulo-login,
+.pagina-autenticacao .titulo-cadastro {
+    gap: 9px;
+}
+
+.pagina-autenticacao .titulo-login h1,
+.pagina-autenticacao .titulo-cadastro h1 {
+    color: var(--auth-ink);
+    font-size: 25px;
+    letter-spacing: -0.035em;
+}
+
+.pagina-autenticacao .auth-description {
+    margin-top: -14px;
+    color: var(--auth-muted);
+    font-size: 13px;
+    line-height: 1.55;
+}
+
+.pagina-autenticacao .barra-horizontal {
+    width: 48px;
+    height: 3px;
+    border-radius: 3px;
+    background: var(--auth-primary);
+}
+
+.pagina-autenticacao .campo-input {
+    gap: 7px;
+}
+
+.pagina-autenticacao .campo-input label {
+    color: #52647a;
+    font-size: 12px;
+    font-weight: 650;
+}
+
+.pagina-autenticacao .campo-input input,
+.pagina-autenticacao .campo-input select {
+    width: 100%;
+    min-height: 44px;
+    padding: 11px 13px;
+    border: 1px solid var(--auth-border);
+    border-radius: 8px;
+    background: #fff;
+    color: var(--auth-ink);
+    font: inherit;
+    font-size: 13px;
+    transition: border-color 0.18s ease, box-shadow 0.18s ease;
+}
+
+.pagina-autenticacao .campo-input input:focus,
+.pagina-autenticacao .campo-input select:focus {
+    border-color: #4a9ab2;
+    outline: none;
+    box-shadow: 0 0 0 3px rgba(23, 107, 135, 0.12);
+}
+
+.pagina-autenticacao .lembrar-me {
+    align-items: center;
+    gap: 9px;
+    color: #52647a;
+    font-size: 12px;
+}
+
+.pagina-autenticacao .lembrar-me input {
+    width: 16px;
+    height: 16px;
+    accent-color: var(--auth-primary);
+}
+
+.pagina-autenticacao .lembrar-me p {
+    margin: 0;
+}
+
+.pagina-autenticacao .auth-submit {
+    width: 100%;
+    min-height: 45px;
+    padding: 12px 16px;
+    align-self: stretch;
+    border: 1px solid var(--auth-primary);
+    border-radius: 8px;
+    background: var(--auth-primary);
+    color: #fff;
+    font-size: 12px;
+    font-weight: 700;
+    letter-spacing: 0.045em;
+    cursor: pointer;
+    transition: background-color 0.18s ease, transform 0.18s ease;
+}
+
+.pagina-autenticacao .auth-submit:hover {
+    background: var(--auth-primary-dark);
+    transform: translateY(-1px);
+}
+
+.pagina-autenticacao .cadastrar,
+.pagina-autenticacao .login {
+    color: var(--auth-muted);
+    font-size: 12px;
+    line-height: 1.5;
+}
+
+.pagina-autenticacao .cadastrar a,
+.pagina-autenticacao .login a {
+    margin-left: 4px;
+    color: var(--auth-primary);
+    font-weight: 700;
+    text-decoration: none;
+}
+
+.pagina-autenticacao .cadastrar a:hover,
+.pagina-autenticacao .login a:hover {
+    color: var(--auth-primary-dark);
+    text-decoration: underline;
+}
+
+.pagina-autenticacao :focus-visible {
+    outline: 3px solid rgba(23, 107, 135, 0.35);
+    outline-offset: 2px;
+}
+
+@media (max-width: 480px) {
+    body.pagina-autenticacao {
+        padding: 16px;
+    }
+
+    .pagina-autenticacao .auth-card {
+        gap: 19px;
+        padding: 27px 22px;
+        border-radius: 14px;
+    }
+}
